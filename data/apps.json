@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "packages": {
+    "photocraft": {
+      "repo": "storytold/photocraft",
+      "tag": "v0.24.3",
+      "version": "0.24.3",
+      "asset": "photocraft-0.24.3-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.3/photocraft-0.24.3-linux-x86_64.tar.gz",
+      "hash": "sha256-uDRL18e5j9s841iulzs5q9Mdp+lECJRqYi5ynDsqblc=",
+      "size": 201181571,
+      "gui": true,
+      "description": "Editor de imagens."
+    },
+    "vectorcraft": {
+      "repo": "storytold/vectorcraft",
+      "tag": "v0.25.3",
+      "version": "0.25.3",
+      "asset": "vectorcraft-0.25.3-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/vectorcraft/releases/download/v0.25.3/vectorcraft-0.25.3-linux-x86_64.tar.gz",
+      "hash": "sha256-58MxsmYnN5KEMUS7vaWJrZXNvLecIQ/zPV4Q/zU5lfE=",
+      "size": 248772600,
+      "gui": true,
+      "description": "Ilustração vetorial."
+    },
+    "lightcraft": {
+      "repo": "storytold/lightcraft",
+      "tag": "v0.22.0",
+      "version": "0.22.0",
+      "asset": "lightcraft-0.22.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz",
+      "hash": "sha256-EDsxeAR752jSn4hhYwhgSjR0wwVXW9QvkiEDk58VJGw=",
+      "size": 132750801,
+      "gui": true,
+      "description": "Biblioteca de fotos e revelação de arquivos RAW."
+    },
+    "pdfcraft": {
+      "repo": "storytold/pdfcraft",
+      "tag": "v0.23.2",
+      "version": "0.23.2",
+      "asset": "pdfcraft-0.23.2-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-0.23.2-linux-x86_64.tar.gz",
+      "hash": "sha256-gihdRb2cpFCsRTEyjUW7JfGmBjzpqO8+gMp2V46khX4=",
+      "size": 162220055,
+      "gui": true,
+      "description": "Ferramenta para ler, organizar, combinar, dividir e proteger PDFs."
+    },
+    "pdfcraft-cli": {
+      "repo": "storytold/pdfcraft",
+      "tag": "v0.23.2",
+      "version": "0.23.2",
+      "asset": "pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/pdfcraft/releases/download/v0.23.2/pdfcraft-cli-0.23.2-linux-x86_64.tar.gz",
+      "hash": "sha256-OaOb/6BQmzV5Y5xliAJKe8O150nXcBpB7EHdzJW35NE=",
+      "size": 51436314,
+      "gui": false,
+      "description": "CLI do PdfCraft."
+    },
+    "designcraft": {
+      "repo": "storytold/designcraft",
+      "tag": "v0.22.0",
+      "version": "0.22.0",
+      "asset": "designcraft-0.22.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz",
+      "hash": "sha256-zvOVbLvU3xCHvIRSAOWeXEeGZqQLGCnUuWWS4Af9m6Y=",
+      "size": 138845703,
+      "gui": true,
+      "description": "Diagramação de páginas e editoração eletrônica."
+    },
+    "figcraft": {
+      "repo": "storytold/figcraft",
+      "tag": "v0.20.0",
+      "version": "0.20.0",
+      "asset": "figcraft-0.20.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-0.20.0-linux-x86_64.tar.gz",
+      "hash": "sha256-+UrJTUQV7VPYgHIH2cxFBhYv7H3VeAnEoZkERX8q+CY=",
+      "size": 126501899,
+      "gui": true,
+      "description": "Design de interfaces e prototipagem."
+    },
+    "figcraft-server": {
+      "repo": "storytold/figcraft",
+      "tag": "v0.20.0",
+      "version": "0.20.0",
+      "asset": "figcraft-server-0.20.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/figcraft/releases/download/v0.20.0/figcraft-server-0.20.0-linux-x86_64.tar.gz",
+      "hash": "sha256-Sa5W89Znpnur/7UC68fEnDMi8TWhSRoiuzi5jOT1MA0=",
+      "size": 5824162,
+      "gui": false,
+      "description": "Servidor colaborativo do FigCraft."
+    },
+    "soundcraft": {
+      "repo": "storytold/soundcraft",
+      "tag": "v0.21.0",
+      "version": "0.21.0",
+      "asset": "soundcraft-0.21.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/soundcraft/releases/download/v0.21.0/soundcraft-0.21.0-linux-x86_64.tar.gz",
+      "hash": "sha256-hlwAQwX4cE/FVouUoo229s5cKAmgo840oC9iwH/az5g=",
+      "size": 29552527,
+      "gui": true,
+      "description": "Estação de trabalho de áudio digital (DAW) para gravação, edição e mixagem."
+    },
+    "wordcraft": {
+      "repo": "storytold/wordcraft",
+      "tag": "v0.20.2",
+      "version": "0.20.2",
+      "asset": "wordcraft-0.20.2-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.20.2/wordcraft-0.20.2-linux-x86_64.tar.gz",
+      "hash": "sha256-kAUsM7GL7fu7HHZ7GiqWIb4hCu+hOATyyliVkbZZM5o=",
+      "size": 170177192,
+      "gui": true,
+      "description": "Processador de textos."
+    },
+    "deckcraft": {
+      "repo": "storytold/deckcraft",
+      "tag": "v0.20.0",
+      "version": "0.20.0",
+      "asset": "deckcraft-0.20.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz",
+      "hash": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg=",
+      "size": 111511787,
+      "gui": true,
+      "description": "Criação e exibição de apresentações de slides."
+    },
+    "gridcraft": {
+      "repo": "storytold/gridcraft",
+      "tag": "v0.20.0",
+      "version": "0.20.0",
+      "asset": "gridcraft-0.20.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/gridcraft/releases/download/v0.20.0/gridcraft-0.20.0-linux-x86_64.tar.gz",
+      "hash": "sha256-yZC7gRaNUDgqxRlLCcuT20zTeiHM1RfBkPVVf1cjMWU=",
+      "size": 63805153,
+      "gui": true,
+      "description": "Planilhas eletrônicas e análise de dados."
+    },
+    "craft-anything": {
+      "repo": "storytold/craft-anything",
+      "tag": "v0.6.1",
+      "version": "0.6.1",
+      "asset": "craft-anything-0.6.1-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/craft-anything/releases/download/v0.6.1/craft-anything-0.6.1-linux-x86_64.tar.gz",
+      "hash": "sha256-g+wHMMkRfzmRIrMVxj7Uw6jTGsVb3ddMuLM80vdu9wQ=",
+      "size": 70371364,
+      "gui": true,
+      "description": "Ferramenta para explorar como softwares funcionam e construir suas próprias versões."
+    },
+    "filmcraft": {
+      "repo": "storytold/filmcraft",
+      "tag": "v0.21.1",
+      "version": "0.21.1",
+      "asset": "filmcraft-0.21.1-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/filmcraft/releases/download/v0.21.1/filmcraft-0.21.1-linux-x86_64.tar.gz",
+      "hash": "sha256-iZ6ILgsJ7Lt/OQOzurxh53T7nFFwdOPwxHr7G5G5oXI=",
+      "size": 121412589,
+      "gui": true,
+      "description": "Edição de vídeo profissional."
+    },
+    "effectcraft": {
+      "repo": "storytold/effectcraft",
+      "tag": "v0.26.0",
+      "version": "0.26.0",
+      "asset": "effectcraft-0.26.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/effectcraft/releases/download/v0.26.0/effectcraft-0.26.0-linux-x86_64.tar.gz",
+      "hash": "sha256-0XYDXv1auwqLVeOHUEqpz3HQC0+9Vi0g9o+t9v7HN1c=",
+      "size": 101442529,
+      "gui": true,
+      "description": "Motion graphics e efeitos visuais (VFX)."
+    },
+    "cadcraft": {
+      "repo": "storytold/cadcraft",
+      "tag": "v0.21.0",
+      "version": "0.21.0",
+      "asset": "cadcraft-0.21.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/cadcraft/releases/download/v0.21.0/cadcraft-0.21.0-linux-x86_64.tar.gz",
+      "hash": "sha256-tjan5+WkF/PzQlFnATuEipgpuWHyE3JgNlSlUjUk3/Q=",
+      "size": 91398806,
+      "gui": true,
+      "description": "Desenho e projeto assistido por computador (CAD)."
+    },
+    "anicraft": {
+      "repo": "storytold/anicraft",
+      "tag": "v0.3.0",
+      "version": "0.3.0",
+      "asset": "anicraft-0.3.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.tar.gz",
+      "hash": "sha256-yDt4wSk783kgrv6L3KREPPHVP+xFBJmHL8f+UkPrEU0=",
+      "size": 35773176,
+      "gui": true,
+      "description": "Animação vetorial 2D."
+    },
+    "texturecraft": {
+      "repo": "storytold/texturecraft",
+      "tag": "v0.7.1",
+      "version": "0.7.1",
+      "asset": "texturecraft-0.7.1-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-linux-x86_64.tar.gz",
+      "hash": "sha256-R3xp63/IWbMBrSmY0+1O8L8u5mFEanJHYT4ns3HTnsE=",
+      "size": 70339481,
+      "gui": true,
+      "description": "Pintura de texturas 3D."
+    },
+    "materialcraft": {
+      "repo": "storytold/materialcraft",
+      "tag": "v0.5.0",
+      "version": "0.5.0",
+      "asset": "materialcraft-0.5.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/materialcraft/releases/download/v0.5.0/materialcraft-0.5.0-linux-x86_64.tar.gz",
+      "hash": "sha256-96Ptx0n7ZQ4FBNclYBnZ9U+59ia0IPKclLj4Il/wPzk=",
+      "size": 88654332,
+      "gui": true,
+      "description": "Criação de materiais procedurais baseados em nós."
+    },
+    "artcraft": {
+      "repo": "storytold/artcraft",
+      "tag": "artcraft-v0.41.1",
+      "version": "0.41.1",
+      "asset": "artcraft-0.41.1-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/artcraft/releases/download/artcraft-v0.41.1/artcraft-0.41.1-linux-x86_64.tar.gz",
+      "hash": "sha256-FJ+XSOozVTF3wCHhreR6GV+tJbiBEp1BeP5b2SKpTrQ=",
+      "size": 49365185,
+      "gui": true,
+      "description": "Hub da suíte ArtCraft."
+    },
+    "artcraft-launcher": {
+      "repo": "storytold/craft-launcher",
+      "tag": "v0.20.7",
+      "version": "0.20.7",
+      "asset": "artcraft-launcher-0.20.7-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.20.7/artcraft-launcher-0.20.7-linux-x86_64.tar.gz",
+      "hash": "sha256-/ZOhreK5Ofqyp1ObXsgXT8Rsj3BJDApZPE03vb08qaY=",
+      "size": 25181067,
+      "gui": true,
+      "description": "Lançador da suíte ArtCraft."
+    }
+  }
+}
