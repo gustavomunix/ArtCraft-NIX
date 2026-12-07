@@ -22,8 +22,19 @@
 , pango
 , vulkan-loader
 , wayland
-, xorg
+, xkeyboard_config
 , zlib
+, libx11
+, libxcomposite
+, libxcursor
+, libxdamage
+, libxext
+, libxfixes
+, libxi
+, libxrandr
+, libxrender
+, libxtst
+, libxcb
 }:
 { pname
 , version
@@ -58,17 +69,18 @@ stdenvNoCC.mkDerivation {
     pango
     vulkan-loader
     wayland
-    xorg.libX11
-    xorg.libXcomposite
-    xorg.libXcursor
-    xorg.libXdamage
-    xorg.libXext
-    xorg.libXfixes
-    xorg.libXi
-    xorg.libXrandr
-    xorg.libXrender
-    xorg.libXtst
-    xorg.libxcb
+    libx11
+    libxcomposite
+    libxcursor
+    libxdamage
+    libxext
+    libxfixes
+    libxi
+    libxrandr
+    libxrender
+    libxtst
+    libxcb
+    xkeyboard_config
     zlib
   ];
 
@@ -95,6 +107,7 @@ stdenvNoCC.mkDerivation {
       if [ -x "$f" ] && [ ! -d "$f" ]; then
         wrapProgram "$f" \
           --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath [ vulkan-loader libGL mesa wayland ]}" \
+          --set XKB_CONFIG_ROOT "${xkeyboard_config}/share/X11/xkb" \
           || true
       fi
     done
