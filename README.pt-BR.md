@@ -6,7 +6,7 @@ ArtCraft no NixOS via tarball oficial linux x86_64. Sem flatpak.
 
 ```nix
 {
-  inputs.artcraft-nix.url = "github:SEU-USUARIO/ArtCraft-NIX";
+  inputs.artcraft-nix.url = "github:gustavomunix/ArtCraft-NIX";
 }
 ```
 
