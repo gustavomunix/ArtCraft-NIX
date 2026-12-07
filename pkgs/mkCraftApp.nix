@@ -106,7 +106,7 @@ stdenvNoCC.mkDerivation {
     for f in $out/bin/*; do
       if [ -x "$f" ] && [ ! -d "$f" ]; then
         wrapProgram "$f" \
-          --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath [ vulkan-loader libGL mesa wayland ]}" \
+          --prefix LD_LIBRARY_PATH : "${lib.makeLibraryPath [ vulkan-loader libGL mesa wayland libxkbcommon ]}" \
           --set XKB_CONFIG_ROOT "${xkeyboard_config}/share/X11/xkb" \
           || true
       fi
