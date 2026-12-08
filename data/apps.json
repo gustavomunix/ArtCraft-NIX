@@ -190,12 +190,12 @@
     },
     "texturecraft": {
       "repo": "storytold/texturecraft",
-      "tag": "v0.7.1",
-      "version": "0.7.1",
-      "asset": "texturecraft-0.7.1-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.1/texturecraft-0.7.1-linux-x86_64.tar.gz",
-      "hash": "sha256-R3xp63/IWbMBrSmY0+1O8L8u5mFEanJHYT4ns3HTnsE=",
-      "size": 70339481,
+      "tag": "v0.7.2",
+      "version": "0.7.2",
+      "asset": "texturecraft-0.7.2-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.tar.gz",
+      "hash": "sha256-nOLv7FRq3fOcwIn+5VY96WJpaQrmMhf9Gz+IMjXcfjQ=",
+      "size": 70352019,
       "gui": true,
       "description": "Pintura de texturas 3D."
     },
