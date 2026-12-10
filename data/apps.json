@@ -3,12 +3,12 @@
   "packages": {
     "photocraft": {
       "repo": "storytold/photocraft",
-      "tag": "v0.24.4",
-      "version": "0.24.4",
-      "asset": "photocraft-0.24.4-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.4/photocraft-0.24.4-linux-x86_64.tar.gz",
-      "hash": "sha256-/MrB2ksEp+hRsgWo2rPAt+X/htvqLZqU82H+7biMWXM=",
-      "size": 204584559,
+      "tag": "v0.24.5",
+      "version": "0.24.5",
+      "asset": "photocraft-0.24.5-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.5/photocraft-0.24.5-linux-x86_64.tar.gz",
+      "hash": "sha256-t2l/nto/1A6vg08y7qDiSaDQFh4OUHro177ka9fceBU=",
+      "size": 208173237,
       "gui": true,
       "description": "Editor de imagens."
     },
@@ -190,12 +190,12 @@
     },
     "texturecraft": {
       "repo": "storytold/texturecraft",
-      "tag": "v0.7.2",
-      "version": "0.7.2",
-      "asset": "texturecraft-0.7.2-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.2/texturecraft-0.7.2-linux-x86_64.tar.gz",
-      "hash": "sha256-nOLv7FRq3fOcwIn+5VY96WJpaQrmMhf9Gz+IMjXcfjQ=",
-      "size": 70352019,
+      "tag": "v0.7.3",
+      "version": "0.7.3",
+      "asset": "texturecraft-0.7.3-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/texturecraft/releases/download/v0.7.3/texturecraft-0.7.3-linux-x86_64.tar.gz",
+      "hash": "sha256-9g4K/theipqOrF2PiA8eB2LATqNnM8wr1l/yvqweLU4=",
+      "size": 71245679,
       "gui": true,
       "description": "Pintura de texturas 3D."
     },
