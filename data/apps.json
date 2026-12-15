@@ -25,12 +25,12 @@
     },
     "lightcraft": {
       "repo": "storytold/lightcraft",
-      "tag": "v0.22.0",
-      "version": "0.22.0",
-      "asset": "lightcraft-0.22.0-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/lightcraft/releases/download/v0.22.0/lightcraft-0.22.0-linux-x86_64.tar.gz",
-      "hash": "sha256-EDsxeAR752jSn4hhYwhgSjR0wwVXW9QvkiEDk58VJGw=",
-      "size": 132750801,
+      "tag": "v0.23.0",
+      "version": "0.23.0",
+      "asset": "lightcraft-0.23.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/lightcraft/releases/download/v0.23.0/lightcraft-0.23.0-linux-x86_64.tar.gz",
+      "hash": "sha256-Io4UjZj478Of92K1Jm1ErqZaMCd4AY+HG2F8XOAX8Ws=",
+      "size": 160568586,
       "gui": true,
       "description": "Biblioteca de fotos e revelação de arquivos RAW."
     },
@@ -223,12 +223,12 @@
     },
     "artcraft-launcher": {
       "repo": "storytold/craft-launcher",
-      "tag": "v0.20.9",
-      "version": "0.20.9",
-      "asset": "artcraft-launcher-0.20.9-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.20.9/artcraft-launcher-0.20.9-linux-x86_64.tar.gz",
-      "hash": "sha256-/miKKxgDvYW/EFdMSYUkPd/KnaU+gAkA4h87hg5rIy0=",
-      "size": 25282322,
+      "tag": "v0.21.0",
+      "version": "0.21.0",
+      "asset": "artcraft-launcher-0.21.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.tar.gz",
+      "hash": "sha256-2c72yTt3uvsC/zJqsi0l+1Fb8wiYPr8rs7PAOkGJ53Q=",
+      "size": 22367452,
       "gui": true,
       "description": "Lançador da suíte ArtCraft."
     }
