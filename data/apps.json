@@ -58,12 +58,12 @@
     },
     "designcraft": {
       "repo": "storytold/designcraft",
-      "tag": "v0.22.0",
-      "version": "0.22.0",
-      "asset": "designcraft-0.22.0-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/designcraft/releases/download/v0.22.0/designcraft-0.22.0-linux-x86_64.tar.gz",
-      "hash": "sha256-zvOVbLvU3xCHvIRSAOWeXEeGZqQLGCnUuWWS4Af9m6Y=",
-      "size": 138845703,
+      "tag": "v0.23.0",
+      "version": "0.23.0",
+      "asset": "designcraft-0.23.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/designcraft/releases/download/v0.23.0/designcraft-0.23.0-linux-x86_64.tar.gz",
+      "hash": "sha256-Vx+6rEd8q6+PTWWpoD4A0U/TVdusy9VBB8nFbe1PXBQ=",
+      "size": 184352965,
       "gui": true,
       "description": "Diagramação de páginas e editoração eletrônica."
     },
