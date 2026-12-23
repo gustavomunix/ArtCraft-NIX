@@ -223,12 +223,12 @@
     },
     "artcraft-launcher": {
       "repo": "storytold/craft-launcher",
-      "tag": "v0.21.0",
-      "version": "0.21.0",
-      "asset": "artcraft-launcher-0.21.0-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.0/artcraft-launcher-0.21.0-linux-x86_64.tar.gz",
-      "hash": "sha256-2c72yTt3uvsC/zJqsi0l+1Fb8wiYPr8rs7PAOkGJ53Q=",
-      "size": 22367452,
+      "tag": "v0.21.1",
+      "version": "0.21.1",
+      "asset": "artcraft-launcher-0.21.1-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-x86_64.tar.gz",
+      "hash": "sha256-qBPFpsUtYz5FOCf+OW540RhbxwYTRQ3kd2GYjMg2tSc=",
+      "size": 24797672,
       "gui": true,
       "description": "Lançador da suíte ArtCraft."
     }
