@@ -102,12 +102,12 @@
     },
     "wordcraft": {
       "repo": "storytold/wordcraft",
-      "tag": "v0.21.0",
-      "version": "0.21.0",
-      "asset": "wordcraft-0.21.0-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/wordcraft/releases/download/v0.21.0/wordcraft-0.21.0-linux-x86_64.tar.gz",
-      "hash": "sha256-wlKKkqGO7Te9GUOTI8+G+2fQUIi1ye+SWlEFwum13ec=",
-      "size": 173578039,
+      "tag": "v0.22.0",
+      "version": "0.22.0",
+      "asset": "wordcraft-0.22.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/wordcraft/releases/download/v0.22.0/wordcraft-0.22.0-linux-x86_64.tar.gz",
+      "hash": "sha256-ROYZwQk5rzjclLEKUJLz1CeJmx2vrWEZpbgq6oANYpM=",
+      "size": 178280672,
       "gui": true,
       "description": "Processador de textos."
     },
@@ -223,12 +223,12 @@
     },
     "artcraft-launcher": {
       "repo": "storytold/craft-launcher",
-      "tag": "v0.21.1",
-      "version": "0.21.1",
-      "asset": "artcraft-launcher-0.21.1-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.1/artcraft-launcher-0.21.1-linux-x86_64.tar.gz",
-      "hash": "sha256-qBPFpsUtYz5FOCf+OW540RhbxwYTRQ3kd2GYjMg2tSc=",
-      "size": 24797672,
+      "tag": "v0.21.2",
+      "version": "0.21.2",
+      "asset": "artcraft-launcher-0.21.2-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.2/artcraft-launcher-0.21.2-linux-x86_64.tar.gz",
+      "hash": "sha256-x+XG7nJf7ybHrOgDwJgVc6G+NWY9aGzQI/o1kdl2ovk=",
+      "size": 25076517,
       "gui": true,
       "description": "Lançador da suíte ArtCraft."
     }
