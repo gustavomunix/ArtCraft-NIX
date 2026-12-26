@@ -113,12 +113,12 @@
     },
     "deckcraft": {
       "repo": "storytold/deckcraft",
-      "tag": "v0.20.0",
-      "version": "0.20.0",
-      "asset": "deckcraft-0.20.0-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/deckcraft/releases/download/v0.20.0/deckcraft-0.20.0-linux-x86_64.tar.gz",
-      "hash": "sha256-O6J2y5lLWYqiDfw9MqqjmgJd7qxZrquixVwSCwfZIMg=",
-      "size": 111511787,
+      "tag": "v0.21.0",
+      "version": "0.21.0",
+      "asset": "deckcraft-0.21.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/deckcraft/releases/download/v0.21.0/deckcraft-0.21.0-linux-x86_64.tar.gz",
+      "hash": "sha256-0qFoeJLWFKoi5ye5uQ1FnOVj/CcJx6P0dGLPcOFkpl4=",
+      "size": 137773799,
       "gui": true,
       "description": "Criação e exibição de apresentações de slides."
     },
@@ -223,12 +223,12 @@
     },
     "artcraft-launcher": {
       "repo": "storytold/craft-launcher",
-      "tag": "v0.21.2",
-      "version": "0.21.2",
-      "asset": "artcraft-launcher-0.21.2-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.2/artcraft-launcher-0.21.2-linux-x86_64.tar.gz",
-      "hash": "sha256-x+XG7nJf7ybHrOgDwJgVc6G+NWY9aGzQI/o1kdl2ovk=",
-      "size": 25076517,
+      "tag": "v0.21.3",
+      "version": "0.21.3",
+      "asset": "artcraft-launcher-0.21.3-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/craft-launcher/releases/download/v0.21.3/artcraft-launcher-0.21.3-linux-x86_64.tar.gz",
+      "hash": "sha256-26LcQ5uVQQUBgy2sEneiLxaUwzPYCpdSieV1C+Il3sk=",
+      "size": 26405408,
       "gui": true,
       "description": "Lançador da suíte ArtCraft."
     }
