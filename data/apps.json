@@ -3,12 +3,12 @@
   "packages": {
     "photocraft": {
       "repo": "storytold/photocraft",
-      "tag": "v0.24.6",
-      "version": "0.24.6",
-      "asset": "photocraft-0.24.6-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/photocraft/releases/download/v0.24.6/photocraft-0.24.6-linux-x86_64.tar.gz",
-      "hash": "sha256-tP4llN8UgaPCQ0js+qsmEehZT3Vzc7cJdfWAJjWieFk=",
-      "size": 208252657,
+      "tag": "v0.25.0",
+      "version": "0.25.0",
+      "asset": "photocraft-0.25.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/photocraft/releases/download/v0.25.0/photocraft-0.25.0-linux-x86_64.tar.gz",
+      "hash": "sha256-P6L9K9YbntdwOyp/q/f+N009vyMYOI/PMGBdB2OSA4w=",
+      "size": 257678602,
       "gui": true,
       "description": "Editor de imagens."
     },
