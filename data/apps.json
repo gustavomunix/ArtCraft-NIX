@@ -179,12 +179,12 @@
     },
     "anicraft": {
       "repo": "storytold/anicraft",
-      "tag": "v0.3.0",
-      "version": "0.3.0",
-      "asset": "anicraft-0.3.0-linux-x86_64.tar.gz",
-      "url": "https://github.com/storytold/anicraft/releases/download/v0.3.0/anicraft-0.3.0-linux-x86_64.tar.gz",
-      "hash": "sha256-yDt4wSk783kgrv6L3KREPPHVP+xFBJmHL8f+UkPrEU0=",
-      "size": 35773176,
+      "tag": "v0.4.0",
+      "version": "0.4.0",
+      "asset": "anicraft-0.4.0-linux-x86_64.tar.gz",
+      "url": "https://github.com/storytold/anicraft/releases/download/v0.4.0/anicraft-0.4.0-linux-x86_64.tar.gz",
+      "hash": "sha256-alLc6mxCToM1jl0RbR96ir+qjgoQNV3TbkePl/xITyk=",
+      "size": 40997372,
       "gui": true,
       "description": "Animação vetorial 2D."
     },
